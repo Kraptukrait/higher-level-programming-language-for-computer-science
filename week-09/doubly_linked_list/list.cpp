@@ -28,7 +28,6 @@ std::string list_as_string(TListNode* head)
     return result;
 }
 
-// Modified in task INF-09.01 ...
 void append_back(TListNode*& head, const int value)
 {
     TListNode *new_entry = new TListNode;
