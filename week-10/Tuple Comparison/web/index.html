@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tuple Comparison Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Tuple Comparison Simulator</h2>
+
+    <div class="controls">
+        <select id="typeSelect">
+            <option value="string-int">Tuple<string, int></option>
+            <option value="int-int">Tuple<int, int></option>
+        </select>
+    </div>
+
+    <div class="tuple-row">
+        <fieldset>
+            <legend>Tuple p1</legend>
+            <input type="text" id="p1First" placeholder="first">
+            <input type="number" id="p1Second" placeholder="second">
+        </fieldset>
+
+        <fieldset>
+            <legend>Tuple p2</legend>
+            <input type="text" id="p2First" placeholder="first">
+            <input type="number" id="p2Second" placeholder="second">
+        </fieldset>
+    </div>
+
+    <div class="controls">
+        <button id="compareBtn">Compare</button>
+        <button id="demoBtn">Load Demo</button>
+        <button id="clearBtn">Clear Log</button>
+    </div>
+
+    <p id="message"></p>
+
+    <h3>Visual Comparison</h3>
+    <div id="visualBox">No comparison yet.</div>
+
+    <h3>Console Output</h3>
+    <pre id="output">Ready.</pre>
+
+    <footer class="site-footer">
+        Author: <a href="https://github.com/kraptukrait" target="_blank" rel="noopener noreferrer">Kraptukrait</a>
+        <span>·</span>
+        <span>Tuple Comparison Simulator</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
