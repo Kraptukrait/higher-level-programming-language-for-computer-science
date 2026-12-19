@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+.controls {
+    margin-bottom: 12px;
+}
+
+input {
+    padding: 6px;
+    font-size: 16px;
+    width: 220px;
+}
+
+button {
+    padding: 6px 14px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-left: 4px;
+}
+
+#message {
+    min-height: 20px;
+    color: #b00;
+    font-size: 14px;
+}
+
+#treeBox {
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    overflow-x: auto;
+    margin-bottom: 20px;
+}
+
+#treeSvg {
+    display: block;
+    margin: 0 auto;
+}
+
+.edge {
+    stroke: #555;
+    stroke-width: 2;
+}
+
+.node-circle {
+    fill: #2c6bed;
+    stroke: #1b439b;
+    stroke-width: 2;
+}
+
+.node-text {
+    fill: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+    text-anchor: middle;
+    dominant-baseline: central;
+}
+
+#output {
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    padding: 16px;
+    border-radius: 4px;
+    font-family: Consolas, monospace;
+    font-size: 16px;
+    min-height: 80px;
+}
+
+.site-footer {
+    margin-top: 32px;
+    padding-top: 14px;
+    border-top: 1px solid #ccc;
+    font-size: 14px;
+    color: #555;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.site-footer a {
+    color: #2c6bed;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.site-footer a:hover {
+    text-decoration: underline;
+}
