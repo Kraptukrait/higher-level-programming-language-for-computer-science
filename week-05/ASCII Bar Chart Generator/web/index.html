@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Console Bar Chart Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Console Bar Chart Simulator</h2>
+
+    <div class="controls">
+        <input type="number" class="val-input" min="1" max="9" value="3">
+        <input type="number" class="val-input" min="1" max="9" value="7">
+        <input type="number" class="val-input" min="1" max="9" value="5">
+        <input type="number" class="val-input" min="1" max="9" value="9">
+        <input type="number" class="val-input" min="1" max="9" value="2">
+        <button id="renderBtn">Draw Chart</button>
+        <button id="randomBtn">Random (1-9)</button>
+    </div>
+
+    <p id="message"></p>
+
+    <h3>Visual Bar Chart</h3>
+    <div id="visualBox"></div>
+
+    <h3>Console Output</h3>
+    <pre id="output">Ready.</pre>
+
+    <footer class="site-footer">
+        Author: <a href="https://github.com/Kraptukrait" target="_blank" rel="noopener noreferrer">Kraptukrait</a>
+        <span>·</span>
+        <span>Console Bar Chart Simulator</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
