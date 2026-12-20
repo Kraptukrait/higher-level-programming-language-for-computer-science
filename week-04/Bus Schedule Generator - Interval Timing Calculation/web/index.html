@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bus Schedule Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Bus Schedule Simulator</h2>
+
+    <div class="controls">
+        <label>
+            Hour (0-23):
+            <input type="number" id="hourInput" min="0" max="23" value="6">
+        </label>
+        <label>
+            Minute (0-59):
+            <input type="number" id="minuteInput" min="0" max="59" value="15">
+        </label>
+        <label>
+            Interval (1-180 min):
+            <input type="number" id="intervalInput" min="1" max="180" value="20">
+        </label>
+        <button id="generateBtn">Generate</button>
+        <button id="resetBtn">Reset</button>
+    </div>
+
+    <p id="message"></p>
+
+    <h3>Visual Timetable (by Hour)</h3>
+    <div id="visualBox"></div>
+
+    <h3>Console Output</h3>
+    <pre id="output">Ready.</pre>
+
+    <footer class="site-footer">
+        Author: <a href="https://github.com/Kraptukrait" target="_blank" rel="noopener noreferrer">Kraptukrait</a>
+        <span>·</span>
+        <span>Bus Schedule Simulator</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
