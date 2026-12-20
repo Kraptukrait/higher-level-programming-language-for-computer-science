@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Person Data Generator Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Person Data Generator Simulator</h2>
+
+    <div class="grid">
+        <div>
+            <h3>Input Lines (last, first, birthDate)</h3>
+            <textarea id="dataInput" rows="6"></textarea>
+        </div>
+
+        <div>
+            <h3>HTML Template (% = short, $ = long)</h3>
+            <textarea id="templateInput" rows="6"></textarea>
+        </div>
+    </div>
+
+    <div class="controls">
+        <button id="generateBtn">Generate</button>
+        <button id="demoBtn">Load Demo</button>
+        <button id="clearBtn">Clear</button>
+    </div>
+
+    <p id="message"></p>
+
+    <h3>Rendered Preview</h3>
+    <div id="previewBox">Empty.</div>
+
+    <h3>Generated HTML Source</h3>
+    <pre id="sourceOutput"></pre>
+
+    <footer class="site-footer">
+        Author: <a href="https://github.com/Kraptukrait" target="_blank" rel="noopener noreferrer">Kraptukrait</a>
+        <span>·</span>
+        <span>Person Data Generator Simulator</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
