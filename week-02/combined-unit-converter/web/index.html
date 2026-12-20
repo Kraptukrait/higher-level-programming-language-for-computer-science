@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Unit Converter Simulator (Lagrange)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Unit Converter Simulator (Lagrange)</h2>
+
+    <div class="controls">
+        <label>
+            Input value:
+            <input type="number" id="valueInput" step="any" value="20">
+        </label>
+        <label>
+            Conversion (1-3):
+            <select id="modeSelect">
+                <option value="1">1 - Celsius to Fahrenheit</option>
+                <option value="2">2 - Meters to Feet</option>
+                <option value="3">3 - Euros to US Dollars</option>
+            </select>
+        </label>
+        <button id="calcBtn">Calculate</button>
+        <button id="demoBtn">Cycle Demos</button>
+    </div>
+
+    <p id="message"></p>
+
+    <h3>Lagrange Selector Weights</h3>
+    <div id="visualBox">Ready.</div>
+
+    <h3>Console Output</h3>
+    <pre id="output">Ready.</pre>
+
+    <footer class="site-footer">
+        Author: <a href="https://github.com/Kraptukrait" target="_blank" rel="noopener noreferrer">Kraptukrait</a>
+        <span>·</span>
+        <span>Unit Converter Simulator (Lagrange)</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
