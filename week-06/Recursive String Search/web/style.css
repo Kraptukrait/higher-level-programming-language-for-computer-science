@@ -1,0 +1,109 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+input {
+    padding: 6px 10px;
+    font-size: 15px;
+    width: 220px;
+    font-family: Consolas, monospace;
+}
+
+button {
+    padding: 6px 14px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#message {
+    min-height: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#visualBox {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 16px;
+    margin-bottom: 20px;
+    font-family: Consolas, monospace;
+    font-size: 15px;
+    overflow-x: auto;
+}
+
+.row {
+    display: flex;
+    margin-bottom: 4px;
+}
+
+.cell {
+    width: 30px;
+    height: 30px;
+    border: 1px solid #999;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 2px;
+    background-color: #fafafa;
+}
+
+.cell-empty {
+    border-color: transparent;
+    background-color: transparent;
+}
+
+.cell-match {
+    background-color: #d8f3dc;
+    border-color: #2d6a4f;
+    font-weight: bold;
+}
+
+.cell-current {
+    background-color: #2c6bed;
+    color: #fff;
+    border-color: #1b439b;
+    font-weight: bold;
+}
+
+#output {
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    padding: 16px;
+    border-radius: 4px;
+    font-family: Consolas, monospace;
+    font-size: 13px;
+    min-height: 150px;
+    white-space: pre-wrap;
+}
+
+.site-footer {
+    margin-top: 32px;
+    padding-top: 14px;
+    border-top: 1px solid #ccc;
+    font-size: 14px;
+    color: #555;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.site-footer a {
+    color: #2c6bed;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.site-footer a:hover {
+    text-decoration: underline;
+}
