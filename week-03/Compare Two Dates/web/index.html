@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Date Comparison Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Date Comparison Simulator</h2>
+
+    <div class="date-row">
+        <fieldset>
+            <legend>First Date</legend>
+            <input type="number" id="d1" placeholder="Day" value="15">
+            <input type="number" id="m1" placeholder="Month" value="5">
+            <input type="number" id="y1" placeholder="Year" value="2024">
+        </fieldset>
+
+        <fieldset>
+            <legend>Second Date</legend>
+            <input type="number" id="d2" placeholder="Day" value="20">
+            <input type="number" id="m2" placeholder="Month" value="5">
+            <input type="number" id="y2" placeholder="Year" value="2024">
+        </fieldset>
+    </div>
+
+    <div class="controls">
+        <button id="compareBtn">Compare Dates</button>
+        <button id="equalDemoBtn">Equal Demo</button>
+        <button id="resetBtn">Reset</button>
+    </div>
+
+    <p id="message"></p>
+
+    <h3>Step-by-Step Comparison</h3>
+    <div id="visualBox">Ready.</div>
+
+    <h3>Console Output</h3>
+    <pre id="output">Ready.</pre>
+
+    <footer class="site-footer">
+        Author: <a href="https://github.com/Kraptukrait" target="_blank" rel="noopener noreferrer">Kraptukrait</a>
+        <span>·</span>
+        <span>Date Comparison Simulator</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
