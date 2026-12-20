@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Recursive Descent Parser Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Recursive Descent Parser Simulator</h2>
+
+    <div class="controls">
+        <input type="text" id="inputString" placeholder="e.g. (1>2U3<4)." value="(1>2U3<4).">
+        <button id="parseBtn">Parse</button>
+        <button id="demoBtn">Load Demos</button>
+        <button id="clearBtn">Clear</button>
+    </div>
+
+    <p id="message"></p>
+
+    <h3>Token Pointer View</h3>
+    <div id="tokenBox">No input parsed yet.</div>
+
+    <h3>Trace / Console Output</h3>
+    <pre id="output">Ready.</pre>
+
+    <footer class="site-footer">
+        Author: <a href="https://github.com/Kraptukrait" target="_blank" rel="noopener noreferrer">Kraptukrait</a>
+        <span>·</span>
+        <span>Recursive Descent Parser Simulator</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
