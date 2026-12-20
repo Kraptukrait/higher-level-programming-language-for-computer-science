@@ -1,0 +1,104 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.val-input {
+    width: 64px;
+    padding: 6px;
+    font-size: 16px;
+    text-align: center;
+    font-family: Consolas, monospace;
+}
+
+button {
+    padding: 6px 14px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#message {
+    min-height: 20px;
+    font-size: 14px;
+    color: #b00;
+}
+
+#visualBox {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: flex-end;
+    gap: 18px;
+    height: 220px;
+}
+
+.bar-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 48px;
+}
+
+.bar-value {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.bar {
+    width: 100%;
+    background-color: #2c6bed;
+    border: 2px solid #1b439b;
+    border-radius: 4px 4px 0 0;
+}
+
+.bar-label {
+    font-family: Consolas, monospace;
+    font-size: 14px;
+    margin-top: 6px;
+    color: #444;
+}
+
+#output {
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    padding: 16px;
+    border-radius: 4px;
+    font-family: Consolas, monospace;
+    font-size: 18px;
+    line-height: 1.4;
+    min-height: 160px;
+}
+
+.site-footer {
+    margin-top: 32px;
+    padding-top: 14px;
+    border-top: 1px solid #ccc;
+    font-size: 14px;
+    color: #555;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.site-footer a {
+    color: #2c6bed;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.site-footer a:hover {
+    text-decoration: underline;
+}
