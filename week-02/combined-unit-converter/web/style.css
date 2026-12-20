@@ -1,0 +1,108 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: flex-end;
+    margin-bottom: 12px;
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    gap: 4px;
+}
+
+input,
+select {
+    padding: 6px 10px;
+    font-size: 15px;
+    font-family: Consolas, monospace;
+}
+
+button {
+    padding: 7px 14px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#message {
+    min-height: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #2d6a4f;
+}
+
+#visualBox {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 16px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-family: Consolas, monospace;
+}
+
+.weight-card {
+    border: 2px solid #888;
+    border-radius: 6px;
+    padding: 10px 14px;
+    min-width: 170px;
+    background-color: #fafafa;
+}
+
+.weight-active {
+    border-color: #1b439b;
+    background-color: #dbeafe;
+}
+
+.weight-title {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.weight-val {
+    font-size: 16px;
+}
+
+#output {
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    padding: 16px;
+    border-radius: 4px;
+    font-family: Consolas, monospace;
+    font-size: 15px;
+    min-height: 90px;
+    white-space: pre-wrap;
+}
+
+.site-footer {
+    margin-top: 32px;
+    padding-top: 14px;
+    border-top: 1px solid #ccc;
+    font-size: 14px;
+    color: #555;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.site-footer a {
+    color: #2c6bed;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.site-footer a:hover {
+    text-decoration: underline;
+}
