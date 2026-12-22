@@ -21,7 +21,7 @@ int main() {
     Number a{5};
     Number b{10};
 
-    Number c = a + b;
+    Number c = a + b; // a.operator+(b);
     cout << c.getValue() << endl;
 
     return 0;
